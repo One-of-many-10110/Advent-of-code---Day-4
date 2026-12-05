@@ -14,6 +14,7 @@ Module Program
                 Return i
             End If
         Next
+        Return 0
     End Function
 
     Function CheckLength(SplitLine As List(Of String), CurrentLen As Integer) As String()
